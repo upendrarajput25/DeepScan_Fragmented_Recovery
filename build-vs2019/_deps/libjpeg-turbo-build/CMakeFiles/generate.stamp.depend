@@ -1,0 +1,27 @@
+# CMake generation dependency list for this directory.
+C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.20/Modules/BasicConfigVersion-AnyNewerVersion.cmake.in
+C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.20/Modules/CMakePackageConfigHelpers.cmake
+C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.20/Modules/CheckCSourceCompiles.cmake
+C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.20/Modules/CheckIncludeFile.cmake
+C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.20/Modules/CheckIncludeFileCXX.cmake
+C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.20/Modules/CheckIncludeFiles.cmake
+C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.20/Modules/CheckTypeSize.cmake
+C:/Program Files (x86)/Microsoft Visual Studio/2019/BuildTools/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/share/cmake-3.20/Modules/WriteBasicConfigVersionFile.cmake
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/CMakeLists.txt
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/cmakescripts/BuildPackages.cmake
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/cmakescripts/GNUInstallDirs.cmake
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/cmakescripts/PackageInfo.cmake
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/cmakescripts/cmake_uninstall.cmake.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/croptest.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/jconfig.h.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/jconfigint.h.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/jversion.h.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/release/Config.cmake.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/release/installer.nsi.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/release/libjpeg.pc.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/release/libturbojpeg.pc.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/release/maketarball.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/tjbenchtest.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/tjexampletest.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/win/projectTargets.cmake.in
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/win/vc/projectTargets-release.cmake.in

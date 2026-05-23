@@ -1,0 +1,14 @@
+# Target labels
+ libpng-populate
+# Source files and their labels
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/libpng-populate
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/be4cb4067d5d8a5fcae23e56217b6701/libpng-populate.rule
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/bbc15094d95c6ce96a2796a84a9f024d/libpng-populate-complete.rule
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-build.rule
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-configure.rule
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-download.rule
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-install.rule
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-mkdir.rule
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-patch.rule
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-test.rule
+D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-update.rule

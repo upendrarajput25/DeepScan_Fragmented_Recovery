@@ -1,0 +1,304 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{BF943257-6EB3-3F88-8DEC-5BDA8C4FAF9A}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Keyword>Win32Proj</Keyword>
+    <Platform>x64</Platform>
+    <ProjectName>jpeg12-static</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">jpeg12-static.dir\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">jpeg12-static.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">jpeg12-static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">jpeg12-static.dir\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">jpeg12-static.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">jpeg12-static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">jpeg12-static.dir\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">jpeg12-static.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">jpeg12-static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">jpeg12-static.dir\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">jpeg12-static.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">jpeg12-static</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;BITS_IN_JSAMPLE=12;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;CMAKE_INTDIR="Debug";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;BITS_IN_JSAMPLE=12;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;CMAKE_INTDIR=\"Debug\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;BITS_IN_JSAMPLE=12;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;CMAKE_INTDIR="Release";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;BITS_IN_JSAMPLE=12;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;CMAKE_INTDIR=\"Release\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;BITS_IN_JSAMPLE=12;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;CMAKE_INTDIR="MinSizeRel";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;BITS_IN_JSAMPLE=12;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;CMAKE_INTDIR=\"MinSizeRel\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;BITS_IN_JSAMPLE=12;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;CMAKE_INTDIR="RelWithDebInfo";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;BITS_IN_JSAMPLE=12;_CRT_SECURE_NO_WARNINGS;_CRT_NONSTDC_NO_WARNINGS;CMAKE_INTDIR=\"RelWithDebInfo\";%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\CMakeLists.txt">
+      <StdOutEncoding>UTF-8</StdOutEncoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Agy_Deepscan/DeepScanRecover -BD:/Agy_Deepscan/DeepScanRecover/build-vs2019 --check-stamp-file D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckCSourceCompiles.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFile.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFileCXX.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFiles.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckTypeSize.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\WriteBasicConfigVersionFile.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\BuildPackages.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\GNUInstallDirs.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\PackageInfo.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\cmake_uninstall.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\croptest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jconfig.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jconfigint.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jversion.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\Config.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\installer.nsi.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\libjpeg.pc.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\libturbojpeg.pc.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\maketarball.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\tjbenchtest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\tjexampletest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\win\projectTargets.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\win\vc\projectTargets-release.cmake.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Agy_Deepscan/DeepScanRecover -BD:/Agy_Deepscan/DeepScanRecover/build-vs2019 --check-stamp-file D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckCSourceCompiles.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFile.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFileCXX.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFiles.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckTypeSize.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\WriteBasicConfigVersionFile.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\BuildPackages.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\GNUInstallDirs.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\PackageInfo.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\cmake_uninstall.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\croptest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jconfig.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jconfigint.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jversion.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\Config.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\installer.nsi.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\libjpeg.pc.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\libturbojpeg.pc.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\maketarball.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\tjbenchtest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\tjexampletest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\win\projectTargets.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\win\vc\projectTargets-release.cmake.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Agy_Deepscan/DeepScanRecover -BD:/Agy_Deepscan/DeepScanRecover/build-vs2019 --check-stamp-file D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckCSourceCompiles.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFile.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFileCXX.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFiles.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckTypeSize.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\WriteBasicConfigVersionFile.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\BuildPackages.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\GNUInstallDirs.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\PackageInfo.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\cmake_uninstall.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\croptest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jconfig.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jconfigint.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jversion.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\Config.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\installer.nsi.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\libjpeg.pc.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\libturbojpeg.pc.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\maketarball.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\tjbenchtest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\tjexampletest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\win\projectTargets.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\win\vc\projectTargets-release.cmake.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Agy_Deepscan/DeepScanRecover -BD:/Agy_Deepscan/DeepScanRecover/build-vs2019 --check-stamp-file D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\BasicConfigVersion-AnyNewerVersion.cmake.in;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckCSourceCompiles.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFile.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFileCXX.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckIncludeFiles.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CheckTypeSize.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\WriteBasicConfigVersionFile.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\BuildPackages.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\GNUInstallDirs.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\PackageInfo.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cmakescripts\cmake_uninstall.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\croptest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jconfig.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jconfigint.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jversion.h.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\Config.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\installer.nsi.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\libjpeg.pc.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\libturbojpeg.pc.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\release\maketarball.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\tjbenchtest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\tjexampletest.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\win\projectTargets.cmake.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\win\vc\projectTargets-release.cmake.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jcapistd.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jccolor.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jcdiffct.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jclossls.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jcmainct.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jcprepct.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jcsample.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jdapistd.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jdcolor.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jddiffct.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jdlossls.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jdmainct.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jdpostct.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jdsample.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jutils.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jccoefct.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jcdctmgr.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jdcoefct.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jddctmgr.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jdmerge.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jfdctfst.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jfdctint.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jidctflt.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jidctfst.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jidctint.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jidctred.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jquant1.c" />
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\jquant2.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\ZERO_CHECK.vcxproj">
+      <Project>{CBF0F72C-1DF9-3319-AA8A-9BB95AF42DD2}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

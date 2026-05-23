@@ -1,0 +1,164 @@
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKEFILES\1CEF4EA71D2BFC56B6A11B160E9491C4\LIBPNG-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-build
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/tmp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/Debug/libpng-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKEFILES\1CEF4EA71D2BFC56B6A11B160E9491C4\LIBPNG-POPULATE-DOWNLOAD.RULE
+setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/download-libpng-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/verify-libpng-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/extract-libpng-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/Debug/libpng-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKEFILES\1CEF4EA71D2BFC56B6A11B160E9491C4\LIBPNG-POPULATE-UPDATE.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/Debug/libpng-populate-update
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKEFILES\1CEF4EA71D2BFC56B6A11B160E9491C4\LIBPNG-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/Debug/libpng-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKEFILES\1CEF4EA71D2BFC56B6A11B160E9491C4\LIBPNG-POPULATE-CONFIGURE.RULE
+setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/Debug/libpng-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKEFILES\1CEF4EA71D2BFC56B6A11B160E9491C4\LIBPNG-POPULATE-BUILD.RULE
+setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/Debug/libpng-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKEFILES\1CEF4EA71D2BFC56B6A11B160E9491C4\LIBPNG-POPULATE-INSTALL.RULE
+setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/Debug/libpng-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKEFILES\1CEF4EA71D2BFC56B6A11B160E9491C4\LIBPNG-POPULATE-TEST.RULE
+setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/Debug/libpng-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKEFILES\BBC15094D95C6CE96A2796A84A9F024D\LIBPNG-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/Debug/libpng-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate-prefix/src/libpng-populate-stamp/Debug/libpng-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKEFILES\BE4CB4067D5D8A5FCAE23E56217B6701\LIBPNG-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild -BD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild --check-stamp-file D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

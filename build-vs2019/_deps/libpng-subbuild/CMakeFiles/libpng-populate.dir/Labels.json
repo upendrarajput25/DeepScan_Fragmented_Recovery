@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/libpng-populate"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/be4cb4067d5d8a5fcae23e56217b6701/libpng-populate.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/bbc15094d95c6ce96a2796a84a9f024d/libpng-populate-complete.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-build.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-configure.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-download.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-install.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-patch.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-test.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/CMakeFiles/1cef4ea71d2bfc56b6a11b160e9491c4/libpng-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"libpng-populate"
+		],
+		"name" : "libpng-populate"
+	}
+}

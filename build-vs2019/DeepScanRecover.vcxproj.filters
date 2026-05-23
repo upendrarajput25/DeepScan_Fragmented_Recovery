@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\BlockMap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\CarverManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\Logger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\LRUCache.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\MathUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\ThreadPool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\RecoveryEngine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\carvers\GenericCarver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\carvers\JpegCarver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\carvers\PngCarver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\carvers\GifCarver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\src\carvers\PdfCarver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{D31C0BA9-941F-3295-A76D-626F768E1B9C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

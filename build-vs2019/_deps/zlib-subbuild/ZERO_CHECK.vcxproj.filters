@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\zlib-subbuild\CMakeFiles\01278ecf5738dbc01fc28211a08fc058\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{E2621056-3FBB-3CBA-AF3C-D46D162F6374}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

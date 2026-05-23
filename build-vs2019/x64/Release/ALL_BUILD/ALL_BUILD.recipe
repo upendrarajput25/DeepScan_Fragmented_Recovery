@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\x64\Release\ZERO_CHECK</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-build\x64\Release\png_genfiles</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\Release\DeepScanRecover.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\Release\cjpeg-static.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\Release\djpeg-static.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\zlib-build\Release\zlib.dll</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\zlib-build\Release\example.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\Release\example-static.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\Release\jpegtran-static.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\md5\Release\md5cmp.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\zlib-build\Release\minigzip.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\Release\rdjpgcom.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\Release\strtest.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\Release\tjbench-static.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\Release\tjunittest-static.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\Release\wrjpgcom.exe</FullPath>
+    </ProjectOutput>
+    <ProjectOutput>
+      <FullPath>D:\Agy_Deepscan\DeepScanRecover\build-vs2019\x64\Release\ALL_BUILD</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles />
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>

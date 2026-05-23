@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\CMakeFiles\0082d9ff40e69f5ed11f043129bf4267\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D387ADC2-C03F-3477-BAC2-60F77FC43B80}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

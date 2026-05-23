@@ -1,0 +1,164 @@
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBJPEG-TURBO-SUBBUILD\CMAKEFILES\60B27947D3BFBBFB6554CA0CB7A4A453\LIBJPEG-TURBO-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/tmp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/Debug/libjpeg-turbo-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBJPEG-TURBO-SUBBUILD\CMAKEFILES\60B27947D3BFBBFB6554CA0CB7A4A453\LIBJPEG-TURBO-POPULATE-DOWNLOAD.RULE
+setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/download-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/verify-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/extract-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/Debug/libjpeg-turbo-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBJPEG-TURBO-SUBBUILD\CMAKEFILES\60B27947D3BFBBFB6554CA0CB7A4A453\LIBJPEG-TURBO-POPULATE-UPDATE.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/Debug/libjpeg-turbo-populate-update
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBJPEG-TURBO-SUBBUILD\CMAKEFILES\60B27947D3BFBBFB6554CA0CB7A4A453\LIBJPEG-TURBO-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/Debug/libjpeg-turbo-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBJPEG-TURBO-SUBBUILD\CMAKEFILES\60B27947D3BFBBFB6554CA0CB7A4A453\LIBJPEG-TURBO-POPULATE-CONFIGURE.RULE
+setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/Debug/libjpeg-turbo-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBJPEG-TURBO-SUBBUILD\CMAKEFILES\60B27947D3BFBBFB6554CA0CB7A4A453\LIBJPEG-TURBO-POPULATE-BUILD.RULE
+setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/Debug/libjpeg-turbo-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBJPEG-TURBO-SUBBUILD\CMAKEFILES\60B27947D3BFBBFB6554CA0CB7A4A453\LIBJPEG-TURBO-POPULATE-INSTALL.RULE
+setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/Debug/libjpeg-turbo-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBJPEG-TURBO-SUBBUILD\CMAKEFILES\60B27947D3BFBBFB6554CA0CB7A4A453\LIBJPEG-TURBO-POPULATE-TEST.RULE
+setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/Debug/libjpeg-turbo-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBJPEG-TURBO-SUBBUILD\CMAKEFILES\798490A5ED3F96FF745349D67C1977DF\LIBJPEG-TURBO-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/Debug/libjpeg-turbo-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/Debug/libjpeg-turbo-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBJPEG-TURBO-SUBBUILD\CMAKEFILES\C38F135D18507EF2608759D171622E62\LIBJPEG-TURBO-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBJPEG-TURBO-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild -BD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild --check-stamp-file D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

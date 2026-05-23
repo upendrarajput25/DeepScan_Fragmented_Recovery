@@ -1,0 +1,10 @@
+^D:\AGY_DEEPSCAN\DEEPSCANRECOVER\BUILD-VS2019\_DEPS\LIBPNG-SUBBUILD\CMAKEFILES\BE4CB4067D5D8A5FCAE23E56217B6701\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild -BD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libpng-subbuild/libpng-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

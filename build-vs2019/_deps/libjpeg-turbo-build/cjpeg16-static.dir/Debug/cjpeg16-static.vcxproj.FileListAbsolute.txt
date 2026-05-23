@@ -1,0 +1,1 @@
+D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\cjpeg16-static.dir\Debug\cjpeg16-static.lib

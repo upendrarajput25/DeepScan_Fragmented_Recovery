@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\png.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngerror.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngget.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngmem.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngpread.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngread.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngrio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngrtran.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngrutil.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngset.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngtrans.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngwio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngwrite.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngwtran.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngwutil.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\intel\intel_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\intel\filter_sse2_intrinsics.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\png.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngconf.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-build\pnglibconf.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngpriv.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngdebug.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pnginfo.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\pngstruct.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{02801DC9-FAB3-35F0-9058-321459400D3F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{D31C0BA9-941F-3295-A76D-626F768E1B9C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

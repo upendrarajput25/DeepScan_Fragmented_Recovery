@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/zlib-subbuild/CMakeFiles/zlib-populate"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/zlib-subbuild/CMakeFiles/01278ecf5738dbc01fc28211a08fc058/zlib-populate.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/zlib-subbuild/CMakeFiles/562d1db02e639c40428f6208caf03cdd/zlib-populate-complete.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/zlib-subbuild/CMakeFiles/350c9d82781dd68ba81dc3ac44d56d9d/zlib-populate-build.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/zlib-subbuild/CMakeFiles/350c9d82781dd68ba81dc3ac44d56d9d/zlib-populate-configure.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/zlib-subbuild/CMakeFiles/350c9d82781dd68ba81dc3ac44d56d9d/zlib-populate-download.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/zlib-subbuild/CMakeFiles/350c9d82781dd68ba81dc3ac44d56d9d/zlib-populate-install.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/zlib-subbuild/CMakeFiles/350c9d82781dd68ba81dc3ac44d56d9d/zlib-populate-mkdir.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/zlib-subbuild/CMakeFiles/350c9d82781dd68ba81dc3ac44d56d9d/zlib-populate-patch.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/zlib-subbuild/CMakeFiles/350c9d82781dd68ba81dc3ac44d56d9d/zlib-populate-test.rule"
+		},
+		{
+			"file" : "D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/zlib-subbuild/CMakeFiles/350c9d82781dd68ba81dc3ac44d56d9d/zlib-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"zlib-populate"
+		],
+		"name" : "zlib-populate"
+	}
+}

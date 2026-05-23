@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cjpeg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\cdjpeg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\rdbmp.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\rdgif.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\rdppm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\rdswitch.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\rdtarga.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Object Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\cjpeg12-static.dir\$(Configuration)\rdgif.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\cjpeg12-static.dir\$(Configuration)\rdppm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\cjpeg16-static.dir\$(Configuration)\rdgif.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build\cjpeg16-static.dir\$(Configuration)\rdppm.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Object Libraries">
+      <UniqueIdentifier>{0AAB2C71-1861-3086-AD16-5E6A2CEB2B23}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{D31C0BA9-941F-3295-A76D-626F768E1B9C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

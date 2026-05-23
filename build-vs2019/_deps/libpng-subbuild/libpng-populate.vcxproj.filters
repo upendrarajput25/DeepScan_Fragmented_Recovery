@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeFiles\1cef4ea71d2bfc56b6a11b160e9491c4\libpng-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeFiles\1cef4ea71d2bfc56b6a11b160e9491c4\libpng-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeFiles\1cef4ea71d2bfc56b6a11b160e9491c4\libpng-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeFiles\1cef4ea71d2bfc56b6a11b160e9491c4\libpng-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeFiles\1cef4ea71d2bfc56b6a11b160e9491c4\libpng-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeFiles\1cef4ea71d2bfc56b6a11b160e9491c4\libpng-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeFiles\1cef4ea71d2bfc56b6a11b160e9491c4\libpng-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeFiles\1cef4ea71d2bfc56b6a11b160e9491c4\libpng-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeFiles\bbc15094d95c6ce96a2796a84a9f024d\libpng-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeFiles\be4cb4067d5d8a5fcae23e56217b6701\libpng-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libpng-subbuild\CMakeFiles\libpng-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{622283D3-7D24-3E0C-BD93-268534D98C88}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

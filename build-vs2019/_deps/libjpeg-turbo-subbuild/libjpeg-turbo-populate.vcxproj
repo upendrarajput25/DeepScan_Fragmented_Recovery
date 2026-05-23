@@ -1,0 +1,959 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{9422A9E2-3925-32AA-B537-548527D75DFD}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Keyword>Win32Proj</Keyword>
+    <Platform>x64</Platform>
+    <ProjectName>libjpeg-turbo-populate</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\60b27947d3bfbbfb6554ca0cb7a4a453\libjpeg-turbo-populate-mkdir.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Creating directories for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/tmp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Creating directories for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/tmp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Creating directories for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/tmp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Creating directories for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/tmp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\60b27947d3bfbbfb6554ca0cb7a4a453\libjpeg-turbo-populate-download.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Performing download step (download, verify and extract) for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/download-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/verify-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/extract-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\libjpeg-turbo-populate-urlinfo.txt;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Performing download step (download, verify and extract) for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/download-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/verify-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/extract-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\libjpeg-turbo-populate-urlinfo.txt;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Performing download step (download, verify and extract) for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/download-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/verify-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/extract-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\libjpeg-turbo-populate-urlinfo.txt;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Performing download step (download, verify and extract) for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/download-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/verify-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -P D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/extract-libjpeg-turbo-populate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\libjpeg-turbo-populate-urlinfo.txt;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\60b27947d3bfbbfb6554ca0cb7a4a453\libjpeg-turbo-populate-update.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No update step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-update
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">No update step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-update
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">No update step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-update
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">No update step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-update
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\60b27947d3bfbbfb6554ca0cb7a4a453\libjpeg-turbo-populate-patch.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No patch step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">No patch step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">No patch step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">No patch step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\60b27947d3bfbbfb6554ca0cb7a4a453\libjpeg-turbo-populate-configure.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No configure step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\tmp\libjpeg-turbo-populate-cfgcmd.txt;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">No configure step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\tmp\libjpeg-turbo-populate-cfgcmd.txt;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">No configure step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\tmp\libjpeg-turbo-populate-cfgcmd.txt;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">No configure step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\tmp\libjpeg-turbo-populate-cfgcmd.txt;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\60b27947d3bfbbfb6554ca0cb7a4a453\libjpeg-turbo-populate-build.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No build step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">No build step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">No build step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">No build step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\60b27947d3bfbbfb6554ca0cb7a4a453\libjpeg-turbo-populate-install.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No install step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">No install step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">No install step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">No install step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\60b27947d3bfbbfb6554ca0cb7a4a453\libjpeg-turbo-populate-test.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">No test step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-test</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">No test step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-test</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">No test step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-test</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">No test step for 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+cd D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-build
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-test</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\798490a5ed3f96ff745349d67c1977df\libjpeg-turbo-populate-complete.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Completed 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/$(Configuration)
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/$(Configuration)/libjpeg-turbo-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-test;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\$(Configuration)\libjpeg-turbo-populate-complete</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Completed 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/$(Configuration)
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/$(Configuration)/libjpeg-turbo-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-test;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\$(Configuration)\libjpeg-turbo-populate-complete</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Completed 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/$(Configuration)
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/$(Configuration)/libjpeg-turbo-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-test;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\$(Configuration)\libjpeg-turbo-populate-complete</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Completed 'libjpeg-turbo-populate'</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/$(Configuration)
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/$(Configuration)/libjpeg-turbo-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/libjpeg-turbo-populate-prefix/src/libjpeg-turbo-populate-stamp/$(Configuration)/libjpeg-turbo-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-install;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-mkdir;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-download;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-update;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-patch;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-configure;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-build;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\src\libjpeg-turbo-populate-stamp\$(Configuration)\libjpeg-turbo-populate-test;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\$(Configuration)\libjpeg-turbo-populate-complete</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\c38f135d18507ef2608759d171622e62\libjpeg-turbo-populate.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\$(Configuration)\libjpeg-turbo-populate-complete;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\libjpeg-turbo-populate</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\$(Configuration)\libjpeg-turbo-populate-complete;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\libjpeg-turbo-populate</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\$(Configuration)\libjpeg-turbo-populate-complete;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\libjpeg-turbo-populate</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</VerifyInputsAndOutputsExist>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\$(Configuration)\libjpeg-turbo-populate-complete;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\libjpeg-turbo-populate</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+      <VerifyInputsAndOutputsExist Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</VerifyInputsAndOutputsExist>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeLists.txt">
+      <StdOutEncoding>UTF-8</StdOutEncoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild -BD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild --check-stamp-file D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeGenericSystem.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeInitializeConfigs.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\ExternalProject-download.cmake.in;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\ExternalProject.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\Platform\Windows.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\Platform\WindowsPaths.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\RepositoryInfo.txt.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\3.20.21032501-MSVC_2\CMakeSystem.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\tmp\libjpeg-turbo-populate-cfgcmd.txt.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild -BD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild --check-stamp-file D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeGenericSystem.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeInitializeConfigs.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\ExternalProject-download.cmake.in;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\ExternalProject.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\Platform\Windows.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\Platform\WindowsPaths.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\RepositoryInfo.txt.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\3.20.21032501-MSVC_2\CMakeSystem.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\tmp\libjpeg-turbo-populate-cfgcmd.txt.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild -BD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild --check-stamp-file D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeGenericSystem.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeInitializeConfigs.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\ExternalProject-download.cmake.in;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\ExternalProject.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\Platform\Windows.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\Platform\WindowsPaths.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\RepositoryInfo.txt.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\3.20.21032501-MSVC_2\CMakeSystem.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\tmp\libjpeg-turbo-populate-cfgcmd.txt.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild -BD:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild --check-stamp-file D:/Agy_Deepscan/DeepScanRecover/build-vs2019/_deps/libjpeg-turbo-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeGenericSystem.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeInitializeConfigs.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\ExternalProject-download.cmake.in;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\ExternalProject.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\Platform\Windows.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\Platform\WindowsPaths.cmake;C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\share\cmake-3.20\Modules\RepositoryInfo.txt.in;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\3.20.21032501-MSVC_2\CMakeSystem.cmake;D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\libjpeg-turbo-populate-prefix\tmp\libjpeg-turbo-populate-cfgcmd.txt.in;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\CMakeFiles\libjpeg-turbo-populate">
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\Agy_Deepscan\DeepScanRecover\build-vs2019\_deps\libjpeg-turbo-subbuild\ZERO_CHECK.vcxproj">
+      <Project>{3A8D98DF-5FA5-39C0-93A0-800B4C5B582D}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
